@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Library_API_Test_Suite" verbose="1" parallel="methods" thread-count="3">
+    <parameter name="environment" value="test"/>
+
+    <listeners>
+        <listener class-name="org.library.listeners.AllureTestListener"/>
+        <listener class-name="org.library.listeners.ExtentTestListener"/>
+    </listeners>
+
+    <suite-files>
+        <suite-file path="src/test/resources/suites/book-api-suite.xml"/>
+    </suite-files>
+</suite>
